@@ -1,42 +1,27 @@
-BELLFIT – KETTLEBELL PWA | Version 1
+BELLFIT V2 – UPDATE FÜR DIE BEREITS VERÖFFENTLICHTE APP
 
-INHALT
-index.html, style.css, app.js, exercises.json, sw.js, manifest.webmanifest und App-Icons.
-Keine externen Bibliotheken, keine Registrierung, keine kostenpflichtigen APIs.
+WICHTIG: Vorher auf der bisherigen BellFit-Seite Einstellungen > JSON exportieren.
+Die ZIP-Datei entpacken und die Dateien im GitHub-Repository BellFit im Root ersetzen.
+GitHub Pages muss weiterhin aus dem Root-Verzeichnis dieses Branches veröffentlichen.
+Nach dem Commit warten, Seite neu laden. Der Service Worker verwendet einen neuen Cache-Namen.
+Die Daten werden unter demselben localStorage-Schlüssel bellfit-data-v1 weitergelesen.
+Alte History-Einträge bleiben als Altformat lesbar; neue Einträge speichern detaillierte Sätze.
 
-SCHNELLSTART AM COMPUTER
-1. ZIP entpacken.
-2. Python 3 installieren, falls noch nicht vorhanden (python.org).
-3. Terminal/Eingabeaufforderung im entpackten Ordner öffnen.
-4. Befehl: python -m http.server 8000
-   Unter Windows gegebenenfalls: py -m http.server 8000
-5. Browser öffnen: http://localhost:8000
-   NICHT index.html per Doppelklick öffnen, da Übungsdaten geladen werden müssen.
+Bedienung: Dauer wählen > Workout generieren > Plan ansehen > Starten.
+Wiederholungsübungen werden nur durch Satz abgeschlossen beendet. Tatsächliche Wdh. links/rechts
+über +/- einstellen. Null wird als ausgelassen markiert. + Satz hängt einen Satz an;
+- Satz entfernt nur einen noch nicht begonnenen letzten Satz. Pausen starten automatisch.
+Zeitbasierte Übungen haben Countdown. App-Wechsel pausiert den Timer. Die laufende Sitzung
+wird lokal gespeichert und nach Neuladen pausiert wiederhergestellt.
 
-SMARTPHONE / INSTALLATION
-Für die dauerhafte Nutzung den gesamten entpackten Ordner auf einen statischen HTTPS-Webhost
-hochladen, z. B. GitHub Pages oder Netlify. Bei Netlify kann der Ordner über die manuelle
-Bereitstellung (Drag & Drop) veröffentlicht werden. Die erzeugte HTTPS-Adresse am Handy öffnen.
-Android/Chrome: Browsermenü > App installieren / Zum Startbildschirm hinzufügen.
-iPhone/Safari: Teilen > Zum Home-Bildschirm > Hinzufügen.
-Nach dem ersten vollständigen Laden wird die App über den Service Worker offline bereitgestellt.
-Die Seite muss auf HTTPS laufen (oder lokal über localhost), damit die PWA installierbar ist.
+Daten sichern: Einstellungen > JSON exportieren; auf neuem Gerät JSON importieren.
+Keine automatische Synchronisation zwischen Geräten.
 
-DATEN
-Verlauf, Favoriten, Ausschlüsse und Feedback liegen nur im lokalen Browser-Speicher.
-Einstellungen > JSON exportieren erstellt ein Backup. Einstellungen > JSON importieren stellt
-es wieder her. Vor Handywechsel oder Browserdaten-Löschung unbedingt exportieren.
-Verschiedene Geräte synchronisieren NICHT automatisch.
+TRAININGSPROFILE.txt enthält alle 15 Parameter. exercises.json ist editierbar.
+Bei neuen Übungen id, phase, pattern, type, dose, secPerRep, sets, rest, sides und switch
+vollständig setzen. Bei Änderungen Cache-Namen in sw.js erhöhen.
 
-ÜBUNGEN ERWEITERN
-Die Datei exercises.json enthält 15 Objekte mit id, name, kind, muscles, dose, steps,
-breath, errors und easy. Für neue Übungen einen eindeutigen Eintrag ergänzen.
-Damit die Übung im Generator erscheint, ihre id in app.js in der passenden Liste
-pools.warm, pools.main oder pools.cool ergänzen. Die kind-Angabe sollte zur Phase passen.
-Nach Änderungen Cache-Version in sw.js (bellfit-v1) erhöhen, neu veröffentlichen und App neu laden.
+GRENZEN: Keine verifizierten Videos/Bilder in der hier zuvor erstellten Basisversion.
+Nicht automatisch ausgeführte Gerätetests sind ungeprüft. Kein Ersatz für Trainingsanleitung.
 
-WICHTIGE GRENZEN
-Keine geprüften Video- oder Bildquellen eingebunden. Kein Tracking der Bewegungsqualität.
-Timer pausiert bewusst, wenn die App in den Hintergrund geht. Bildschirm während des Trainings
-geöffnet lassen. Tatsächliche Sätze/Wiederholungen nach dem Training im Verlauf eintragen;
-die App kann sie nicht automatisch erkennen. Nicht als medizinische Beratung verstehen.
+BILDER: 15 bereitgestellte JPGs unter images/. 12 passend zu vorhandenen Übungen eingebunden. halo.jpg, catcow.jpg und squatmob.jpg sind als Reserve enthalten. Illustrationen sind keine verifizierten Trainer-Demonstrationen.
