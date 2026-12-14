@@ -1,0 +1,167 @@
+[
+  {
+    "id": "deadlift",
+    "name": "Kettlebell Deadlift",
+    "kind": "Kraft",
+    "muscles": "Beine, Gesäß, Rücken",
+    "dose": "8–10 Wdh.",
+    "steps": "Kettlebell zwischen die Füße stellen. Hüfte nach hinten schieben, Knie leicht beugen. Griff greifen, Rumpf fest. Über die Füße aufrichten und kontrolliert absetzen.",
+    "breath": "Beim Aufrichten ausatmen.",
+    "errors": "Rücken rund machen; Gewicht vom Körper wegführen.",
+    "easy": "Ohne Gewicht Hüftbeuge üben."
+  },
+  {
+    "id": "squat",
+    "name": "Goblet Squat",
+    "kind": "Kraft",
+    "muscles": "Beine, Gesäß, Rumpf",
+    "dose": "6–8 Wdh.",
+    "steps": "Kettlebell mit beiden Händen vor der Brust halten. Füße bequem breit. Langsam hinsetzen, Knie folgen den Zehen. Über den ganzen Fuß aufstehen.",
+    "breath": "Beim Aufstehen ausatmen.",
+    "errors": "Fersen anheben; nach vorn einknicken.",
+    "easy": "Kniebeuge zum Stuhl ohne Gewicht."
+  },
+  {
+    "id": "row",
+    "name": "Einarmiges Rudern",
+    "kind": "Kraft",
+    "muscles": "Rücken, Arme",
+    "dose": "8 je Seite",
+    "steps": "Mit freier Hand auf stabilem Tisch abstützen. Rücken neutral. Kettlebell nah an die Hüfte ziehen und langsam senken. Seite wechseln.",
+    "breath": "Beim Ziehen ausatmen.",
+    "errors": "Schulter hochziehen; Oberkörper verdrehen.",
+    "easy": "Rudern ohne Gewicht simulieren."
+  },
+  {
+    "id": "carry",
+    "name": "Suitcase Carry",
+    "kind": "Stabilität",
+    "muscles": "Rumpf, Griff, Beine",
+    "dose": "30 Sek. je Seite",
+    "steps": "Kettlebell seitlich tragen. Aufrecht gehen, Schultern waagerecht halten. Nach halber Zeit die Hand wechseln.",
+    "breath": "Ruhig weiteratmen.",
+    "errors": "Zur belasteten Seite kippen.",
+    "easy": "Im Stand halten oder kürzer tragen."
+  },
+  {
+    "id": "press",
+    "name": "Floor Press",
+    "kind": "Kraft",
+    "muscles": "Brust, Trizeps",
+    "dose": "6–8 je Seite",
+    "steps": "Auf den Rücken legen, Knie anstellen. Kettlebell mit beiden Händen sicher zur Startposition bringen. Ellbogen bodennah, kontrolliert nach oben drücken. Seite wechseln.",
+    "breath": "Beim Drücken ausatmen.",
+    "errors": "Handgelenk abknicken; Gewicht fallen lassen.",
+    "easy": "Ohne Gewicht drücken. Nur ausführen, wenn 8 kg sicher kontrollierbar sind."
+  },
+  {
+    "id": "bridge",
+    "name": "Glute Bridge",
+    "kind": "Kraft",
+    "muscles": "Gesäß, Rumpf",
+    "dose": "10–12 Wdh.",
+    "steps": "Rückenlage, Füße aufstellen. Bauch leicht anspannen, Becken anheben, kurz halten und langsam absenken.",
+    "breath": "Beim Anheben ausatmen.",
+    "errors": "Ins Hohlkreuz drücken.",
+    "easy": "Kleinere Bewegungsamplitude."
+  },
+  {
+    "id": "bird",
+    "name": "Bird Dog",
+    "kind": "Stabilität",
+    "muscles": "Rumpf, Rücken",
+    "dose": "6 je Seite",
+    "steps": "Vierfüßlerstand. Gegenüberliegenden Arm und Bein langsam strecken, Becken ruhig halten, wechseln.",
+    "breath": "Gleichmäßig atmen.",
+    "errors": "Rücken überstrecken; Hüfte drehen.",
+    "easy": "Nur ein Bein oder einen Arm bewegen."
+  },
+  {
+    "id": "march",
+    "name": "Marchieren am Platz",
+    "kind": "Warm-up",
+    "muscles": "Kreislauf, Beine",
+    "dose": "45 Sek.",
+    "steps": "Locker auf der Stelle gehen, Arme mitschwingen, Tempo langsam steigern.",
+    "breath": "Locker atmen.",
+    "errors": "Zu schnell beginnen.",
+    "easy": "Langsam gehen."
+  },
+  {
+    "id": "hinge",
+    "name": "Hüftbeuge ohne Gewicht",
+    "kind": "Warm-up",
+    "muscles": "Hüfte, Rücken",
+    "dose": "8 Wdh.",
+    "steps": "Hände an die Hüfte. Po nach hinten schieben, Rücken lang lassen, wieder aufrichten.",
+    "breath": "Beim Aufrichten ausatmen.",
+    "errors": "Rücken rund werden lassen.",
+    "easy": "Kleine Bewegung."
+  },
+  {
+    "id": "shoulder",
+    "name": "Schulterkreisen",
+    "kind": "Warm-up",
+    "muscles": "Schultern",
+    "dose": "40 Sek.",
+    "steps": "Arme locker hängen lassen, Schultern langsam vor- und rückwärts kreisen.",
+    "breath": "Ruhig atmen.",
+    "errors": "Hastige Bewegungen.",
+    "easy": "Kleinere Kreise."
+  },
+  {
+    "id": "step",
+    "name": "Seitliche Schritte",
+    "kind": "Warm-up",
+    "muscles": "Beine, Kreislauf",
+    "dose": "45 Sek.",
+    "steps": "Im Wechsel einen Schritt zur Seite und zurück machen, Arme locker bewegen.",
+    "breath": "Locker atmen.",
+    "errors": "Hektische Schritte.",
+    "easy": "Langsamer treten."
+  },
+  {
+    "id": "hip",
+    "name": "Hüftmobilisation",
+    "kind": "Mobilität",
+    "muscles": "Hüfte",
+    "dose": "40 Sek.",
+    "steps": "Im Stand mit Unterstützung langsam kleine Hüftkreise in beide Richtungen ausführen.",
+    "breath": "Gleichmäßig atmen.",
+    "errors": "In Schmerz hineindrehen.",
+    "easy": "Kleinere Kreise."
+  },
+  {
+    "id": "calf",
+    "name": "Wadenstretch",
+    "kind": "Cool-down",
+    "muscles": "Waden",
+    "dose": "30 Sek. je Seite",
+    "steps": "Im Ausfallschritt Hände an Wand, hintere Ferse zum Boden sinken lassen. Seite wechseln.",
+    "breath": "Ruhig atmen.",
+    "errors": "Federn oder stark ziehen.",
+    "easy": "Abstand zur Wand verkleinern."
+  },
+  {
+    "id": "chest",
+    "name": "Brustöffnung",
+    "kind": "Cool-down",
+    "muscles": "Brust, Schultern",
+    "dose": "40 Sek.",
+    "steps": "Aufrecht stehen, Hände locker hinter dem Rücken führen oder Arme seitlich öffnen. Sanft halten.",
+    "breath": "Langsam atmen.",
+    "errors": "Schultern hochziehen.",
+    "easy": "Arme tiefer halten."
+  },
+  {
+    "id": "breath",
+    "name": "Ruhiges Atmen",
+    "kind": "Cool-down",
+    "muscles": "Atmung, Entspannung",
+    "dose": "40 Sek.",
+    "steps": "Bequem stehen oder sitzen. Langsam durch die Nase ein- und entspannt ausatmen.",
+    "breath": "Ohne Atemanhalten.",
+    "errors": "Atem erzwingen.",
+    "easy": "Natürlich weiteratmen."
+  }
+]
